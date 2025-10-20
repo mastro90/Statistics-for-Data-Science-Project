@@ -74,9 +74,7 @@ To validate the theoretical results, the team performed controlled experiments u
 ### Calibration Algorithm
 - **Isotonic Regression** was used for probability calibration.  
 - The **optimal number of bins** was determined using **Sturges' rule**:  
-  \[
-  \text{Number of bins} = \log_2(n) + 1
-  \]
+ `Number of bins = log2(n) + 1`
 - The **decision threshold α** was explored across 100 possible values to determine the optimal cutoff.
 
 ### Model Evaluation
